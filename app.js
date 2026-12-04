@@ -136,6 +136,12 @@ scenarioButtons.forEach(button => {
 
 const searchIndex = [
   [
+    "Tekoäly pelimoottorissa ja Unreal Engine 6",
+    "Artikkeli",
+    "kehittajan-tyo.html#tekoaly-pelimoottorissa",
+    "animaatio animaatiot animaatioiden tekeminen prompti tekstiohje pelikehitin pelieditori valaistus Kimodo Sequencer UE5 UE6 Blueprint Verse Scene Graph"
+  ],
+  [
     "Mitä kehittäjän on osattava tekoälyaikana?",
     "Artikkeli",
     "kehittajan-tyo.html",

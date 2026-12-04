@@ -151,6 +151,10 @@ details ul { padding-left: 1.2rem; margin-block: 0; }
 details li + li { margin-top: .55rem; }
 .teacher-details { border-top: 1px solid var(--line); }
 .role-section { border-bottom: 1px solid var(--line); }
+.article-preview { background: var(--surface); border-bottom: 1px solid var(--line); }
+.article-preview-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 3rem; padding-block: clamp(1.75rem, 3.5vw, 3rem); }
+.article-preview-inner > div { flex: 1 1 35rem; max-width: 65ch; }
+.article-preview h2 { margin: .55rem 0; font-size: clamp(1.6rem, 3vw, 2.4rem); text-wrap: balance; }
 .role-layout { display: grid; grid-template-columns: 1fr 1.45fr; align-items: start; gap: clamp(2rem,6vw,6rem); }
 .role-layout h2 { margin-top: .65rem; max-width: 13em; }
 .role-copy > p { color: var(--soft); margin-bottom: 1rem; }

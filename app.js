@@ -136,6 +136,12 @@ scenarioButtons.forEach(button => {
 
 const searchIndex = [
   [
+    "Mitä kehittäjän on osattava tekoälyaikana?",
+    "Artikkeli",
+    "kehittajan-tyo.html",
+    "ohjelmistokehitys pelikehitys osaaminen ennen nyt ennen ja jälkeen työn muutos vähenee kasvaa säilyy ennallaan perustaidot juniori tulevaisuus kirjasto kaksoisvaraus vartija pelitestaus käsikirjoitus tuottavuus tutkimus"
+  ],
+  [
     "Miten kehittäjän työ muuttuu?",
     "Kehittäjän rooli",
     "index.html#kehittajan-tyo",

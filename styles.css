@@ -156,6 +156,15 @@ details li + li { margin-top: .55rem; }
 .role-copy > p { color: var(--soft); margin-bottom: 1rem; }
 .role-copy > .lesson-lead { color: var(--text); font-size: 1.2rem; }
 .role-copy details { border-top: 1px solid var(--line); }
+.reading-link, .feature-body a { color: var(--lilac); text-decoration: underline; text-underline-offset: .17em; }
+.feature { max-width: 62rem; }
+.feature-header { padding-block: clamp(1.75rem, 5vw, 4rem) 2rem; border-bottom: 1px solid var(--line); }
+.feature-header h1 { max-width: 17ch; font-size: clamp(2.35rem, 6vw, 4.8rem); letter-spacing: -.055em; margin: .8rem 0 1.25rem; }
+.feature-header > p:last-child { max-width: 65ch; font-size: clamp(1.1rem, 2vw, 1.35rem); }
+.feature-body { max-width: 68ch; margin-inline: auto; padding-block: 2rem clamp(3rem, 6vw, 5rem); font-size: 1.075rem; line-height: 1.75; color: #c9c7d2; }
+.feature-body h2 { margin: 2.5rem 0 1rem; font-size: clamp(1.6rem, 3.2vw, 2.35rem); text-wrap: balance; }
+.feature-body h2, .feature-body strong { color: var(--text); }
+.feature-body p + p { margin-top: 1rem; }
 .schedule { list-style: none; padding: 0; margin: 0; }
 .schedule li { display: grid; grid-template-columns: 4.4rem 1fr; gap: .4rem; }
 .schedule strong { color: var(--lilac); font: 540 .9rem/1.8 var(--mono); }
